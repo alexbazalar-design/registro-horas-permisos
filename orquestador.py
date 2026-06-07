@@ -413,10 +413,13 @@ def ejecutar_validacion(tarea: dict) -> tuple[bool, str]:
 # GUARD DE SEGURIDAD  (antes de commitear)
 # ============================================================
 
-def guard_pre_commit() -> tuple[bool, str]:
-    """Inspecciona el diff de trabajo. Para si hay credenciales, conflictos
-    o SQL destructivo. Devuelve (seguro, motivo)."""
-    r = subprocess.run(["git", "diff", "--unified=0"], capture_output=True,
+def guard_pre_commit(archivos: list[str] = None) -> tuple[bool, str]:
+    """Inspecciona el diff de los archivos de la tarea. Para si hay credenciales,
+    conflictos o SQL destructivo. Devuelve (seguro, motivo)."""
+    cmd = ["git", "diff", "--unified=0"]
+    if archivos:
+        cmd += ["--"] + archivos
+    r = subprocess.run(cmd, capture_output=True,
                        text=True, cwd=str(BASE_DIR), encoding="utf-8", errors="replace")
     diff = (r.stdout or "")
     # Solo mirar lineas anadidas
@@ -431,9 +434,25 @@ def guard_pre_commit() -> tuple[bool, str]:
 # GIT COMMIT  (por tarea, nunca push)
 # ============================================================
 
-def git_commit(id_tarea: str, descripcion: str) -> bool:
+def revertir_archivos(archivos: list[str]):
+    """Tras una tarea Failed, devuelve sus archivos al estado committeado para no
+    dejar codigo rechazado en el arbol: restaura los trackeados y borra los nuevos."""
+    for f in (archivos or []):
+        subprocess.run(["git", "checkout", "HEAD", "--", f],
+                       cwd=str(BASE_DIR), capture_output=True)
+        subprocess.run(["git", "clean", "-f", "--", f],
+                       cwd=str(BASE_DIR), capture_output=True)
+    if archivos:
+        log(f"Archivos revertidos tras Failed: {archivos}", "WARN")
+
+
+def git_commit(id_tarea: str, descripcion: str, archivos: list[str] = None) -> bool:
     try:
-        subprocess.run(["git", "add", "-A"], cwd=str(BASE_DIR), check=True, capture_output=True)
+        # CRITICO: stagear SOLO los archivos de la tarea, NUNCA 'git add -A'.
+        # Con -A, el output rechazado de una tarea Failed se cuela en el commit
+        # de la siguiente tarea exitosa (bug real observado en pruebas).
+        add_cmd = ["git", "add", "--"] + archivos if archivos else ["git", "add", "-A"]
+        subprocess.run(add_cmd, cwd=str(BASE_DIR), check=True, capture_output=True)
         msg = f"feat({id_tarea}): {descripcion[:60]}\n\nCo-Authored-By: Claude + DeepSeek"
         subprocess.run(["git", "commit", "-m", msg], cwd=str(BASE_DIR), check=True, capture_output=True)
         log(f"Git commit OK: {id_tarea}")
@@ -480,11 +499,11 @@ def ejecutar_tarea(tarea: dict) -> tuple[str, str]:
             if not ok_val:
                 log(f"Validacion fallo: {val_msg}", "WARN")
                 return "Review Required", f"Claude aprobo pero validacion fallo: {val_msg}"
-            seguro, motivo = guard_pre_commit()
+            seguro, motivo = guard_pre_commit(archivos)
             if not seguro:
                 log(f"GUARD: {motivo}", "WARN")
                 return "Review Required", f"Bloqueado por seguridad: {motivo}"
-            git_commit(tarea["id"], tarea["description"])
+            git_commit(tarea["id"], tarea["description"], archivos)
             return "Completed", f"OK en intento {intento}: {razon[:80]}"
 
         if decision == "RETRY":
@@ -497,8 +516,10 @@ def ejecutar_tarea(tarea: dict) -> tuple[str, str]:
             return "Review Required", razon
 
         # FAIL
+        revertir_archivos(archivos)
         return "Failed", f"FAIL: {razon[:200]}"
 
+    revertir_archivos(archivos)
     return "Failed", f"Maximo de reintentos ({MAX_REINTENTOS}) alcanzado"
 
 

@@ -66,7 +66,7 @@ registro-tasks-plan.md:
 - **location**: `pages/5_Sincronizar.py`
 - **description**: Pagina Streamlit para sincronizar entre ordenadores. Boton de descarga (st.download_button) que baja el data/registros.json actual. Un st.file_uploader para subir un JSON; al subir, FUSIONAR por id (para cada una de las 4 listas: añadir registros cuyo id no existe localmente, actualizar los que coinciden por id; NO borrar locales que no esten en el subido). Mostrar cuantos registros se añadieron/actualizaron por lista. Guardar con storage.guardar. Importar storage y json. Validar que el JSON subido tenga las 4 claves antes de fusionar; si no, mostrar error y no tocar nada.
 - **validation**: `py -3.11 -m py_compile pages/5_Sincronizar.py`. Checkpoint visual: subir un JSON con un operario nuevo lo añade sin borrar los existentes.
-- **status**: Not Completed
-- **log**:
+- **status**: Completed
+- **log**: [2026-06-08 01:18] OK en intento 1: El código cumple todos los requisitos: importa `storage` y `json`, implementa `s
 +- **log**: [2026-06-08 00:54] OK en intento 1: el código es sintácticamente válido (py_compile pasará), importa storage, lista 
 registro-tasks-plan.md:
