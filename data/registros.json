@@ -1,0 +1,12 @@
+{
+  "operarios": [
+    {"id": "op1", "nombre": "Carlos Méndez", "activo": true},
+    {"id": "op2", "nombre": "Ana Torres", "activo": true},
+    {"id": "op3", "nombre": "Luis Fernández", "activo": true},
+    {"id": "op4", "nombre": "María Gómez", "activo": true},
+    {"id": "op5", "nombre": "Javier Ruiz", "activo": true}
+  ],
+  "horas": [],
+  "permisos": [],
+  "fichajes": []
+}
