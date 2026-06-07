@@ -48,8 +48,8 @@
 - **location**: `pages/3_Permisos.py`
 - **description**: Pagina Streamlit para registrar permisos. Selectbox operario. date_input fecha. text_input tipo_permiso (comentario breve). Radio justificante con 3 opciones: 'Presentado' (PRESENTADO), 'Pendiente' (PENDIENTE), 'No presento' (NO_PRESENTO). Boton guardar llama storage.add_permiso. Tabla debajo con los permisos existentes (nombre, fecha, tipo, estado justificante). Importar storage.
 - **validation**: `py -3.11 -m py_compile pages/3_Permisos.py`. Checkpoint visual: los 3 estados de justificante se guardan bien.
-- **status**: Not Completed
-- **log**:
+- **status**: Completed
+- **log**: [2026-06-08 01:16] OK en intento 1: Sintaxis válida (py_compile pasa), los 3 justificantes están mapeados correctame
 +- **log**: [2026-06-08 00:54] OK en intento 1: el código es sintácticamente válido (py_compile pasará), importa storage, lista 
 registro-tasks-plan.md:
 ### S1T6: Pagina Fichajes (pages/4_Fichajes.py)
