@@ -11,9 +11,8 @@
 - **location**: `storage.py`
 - **description**: Crea storage.py, modulo unico de acceso al JSON en data/registros.json. Funciones: cargar() devuelve dict con claves operarios, horas, permisos, fichajes (si el archivo no existe, crear estructura vacia con esas 4 listas); guardar(data) escribe con indent=2 y ensure_ascii=False; nuevo_id(prefijo) genera id unico tipo 'h7'/'p3' segun prefijo y los ya existentes. Funciones de dominio: listar_operarios(solo_activos=False), add_operario(nombre), editar_operario(id, nombre, activo), add_hora(operario_id, fecha, tipo, horas, minutos, comentario) donde tipo es 'EXTRA' o 'DEVOLUCION' y se guarda total_min en negativo si es DEVOLUCION, en positivo si EXTRA; add_permiso(operario_id, fecha, tipo_permiso, justificante); add_fichaje(operario_id, fecha, hora_entrada, hora_salida). Todo el tiempo en MINUTOS internamente. No usar Streamlit aqui, solo logica pura y json.
 - **validation**: `py -3.11 -m py_compile storage.py`. Debe importar sin Streamlit y cargar() debe devolver las 4 listas.
-- **status**: Not Completed
-- **log**:
-
+- **status**: Completed
+- **log**: [2026-06-07 12:44] OK en intento 1: todas las funciones requeridas están presentes y correctas. `cargar()` crea estr
 ### S1T1: Utilidades de calculo (calculos.py)
 - **depends_on**: [S1T0]
 - **location**: `calculos.py`
