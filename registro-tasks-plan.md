@@ -32,9 +32,8 @@
 - **location**: `pages/1_Operarios.py`
 - **description**: Pagina Streamlit para gestionar operarios. Listar operarios actuales en una tabla. Formulario para añadir nuevo operario (nombre). Para cada operario, permitir MODIFICAR el nombre y activar/desactivar (usar st.data_editor o un selectbox + text_input + boton guardar que llame storage.editar_operario). Importar storage. Tras guardar, st.rerun().
 - **validation**: `py -3.11 -m py_compile pages/1_Operarios.py`. Checkpoint visual: se puede editar un nombre y persiste.
-- **status**: Not Completed
-- **log**:
-
+- **status**: Completed
+- **log**: [2026-06-08 00:54] OK en intento 1: el código es sintácticamente válido (py_compile pasará), importa storage, lista 
 ### S1T4: Pagina Horas Extra / Devolucion (pages/2_Horas.py)
 - **depends_on**: [S1T1]
 - **location**: `pages/2_Horas.py`
@@ -42,6 +41,7 @@
 - **validation**: `py -3.11 -m py_compile pages/2_Horas.py`. Checkpoint visual: una devolucion aparece en negativo en la tabla.
 - **status**: Not Completed
 - **log**:
++- **log**: [2026-06-08 00:54] OK en intento 1: el código es sintácticamente válido (py_compile pasará), importa storage, lista 
 
 ### S1T5: Pagina Permisos (pages/3_Permisos.py)
 - **depends_on**: [S1T0]
@@ -50,7 +50,8 @@
 - **validation**: `py -3.11 -m py_compile pages/3_Permisos.py`. Checkpoint visual: los 3 estados de justificante se guardan bien.
 - **status**: Not Completed
 - **log**:
-
++- **log**: [2026-06-08 00:54] OK en intento 1: el código es sintácticamente válido (py_compile pasará), importa storage, lista 
+registro-tasks-plan.md:
 ### S1T6: Pagina Fichajes (pages/4_Fichajes.py)
 - **depends_on**: [S1T0]
 - **location**: `pages/4_Fichajes.py`
@@ -58,7 +59,8 @@
 - **validation**: `py -3.11 -m py_compile pages/4_Fichajes.py`. Checkpoint visual: se guarda entrada y salida.
 - **status**: Not Completed
 - **log**:
-
++- **log**: [2026-06-08 00:54] OK en intento 1: el código es sintácticamente válido (py_compile pasará), importa storage, lista 
+registro-tasks-plan.md:
 ### S1T7: Pagina Sincronizar JSON (pages/5_Sincronizar.py)
 - **depends_on**: [S1T0]
 - **location**: `pages/5_Sincronizar.py`
@@ -66,3 +68,5 @@
 - **validation**: `py -3.11 -m py_compile pages/5_Sincronizar.py`. Checkpoint visual: subir un JSON con un operario nuevo lo añade sin borrar los existentes.
 - **status**: Not Completed
 - **log**:
++- **log**: [2026-06-08 00:54] OK en intento 1: el código es sintácticamente válido (py_compile pasará), importa storage, lista 
+registro-tasks-plan.md:

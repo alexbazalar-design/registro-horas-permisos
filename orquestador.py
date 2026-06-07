@@ -169,9 +169,11 @@ def marcar_tarea(plan: str, id_tarea: str, nuevo_status: str, log_msg: str = "")
     )
     if log_msg:
         ts = datetime.now().strftime("%Y-%m-%d %H:%M")
+        # rstrip evita whitespace final que romperia 'git diff --check'.
+        linea_log = f"\\1 [{ts}] {log_msg}".rstrip()
         plan = re.sub(
             rf"(### {id_tarea}:.*?\*\*log\*\*:)\s*\n",
-            rf"\1 [{ts}] {log_msg}\n",
+            linea_log + "\n",
             plan, flags=re.DOTALL, count=1,
         )
     return plan
@@ -196,9 +198,13 @@ def limpiar_basura() -> list[str]:
     proyecto tiene espacios, asi que es seguro borrarlos. Problema conocido."""
     eliminados = []
     for p in BASE_DIR.iterdir():
-        if p.name == ".git":
+        if p.name in (".git", ".aider.tags.cache.v4"):
             continue
-        if " " in p.name:
+        # Firmas de basura: nombre con espacio (prosa "Let's craft...") o
+        # DIRECTORIO con punto en el nombre (prosa "Procedo.pages"); los
+        # directorios legitimos del proyecto (pages, data, docs) no tienen puntos.
+        es_basura = " " in p.name or (p.is_dir() and "." in p.name and not p.name.startswith("."))
+        if es_basura:
             try:
                 if p.is_dir():
                     import shutil
@@ -372,11 +378,15 @@ def ejecutar_validacion(tarea: dict) -> tuple[bool, str]:
                 if r.returncode != 0:
                     return False, f"py_compile fallo en {ruta}: {(r.stderr or '')[:200]}"
 
-    # 2) git diff --check (conflictos / whitespace roto)
-    r = subprocess.run(["git", "diff", "--check"], capture_output=True,
-                       text=True, cwd=str(BASE_DIR), encoding="utf-8", errors="replace")
-    if r.returncode != 0 and (r.stdout or "").strip():
-        return False, f"git diff --check: {(r.stdout or '')[:200]}"
+    # 2) git diff --check SOLO sobre los archivos de la tarea (conflictos / whitespace).
+    #    CRITICO: sin acotar a los archivos de la tarea, el propio plan (que el
+    #    orquestador modifica) introduce whitespace y bloquea tareas no relacionadas.
+    archivos = archivos_de_tarea(tarea)
+    if archivos:
+        r = subprocess.run(["git", "diff", "--check", "--"] + archivos, capture_output=True,
+                           text=True, cwd=str(BASE_DIR), encoding="utf-8", errors="replace")
+        if r.returncode != 0 and (r.stdout or "").strip():
+            return False, f"git diff --check: {(r.stdout or '')[:200]}"
 
     # 3) Si la validacion declarada es un comando ejecutable, correrlo
     val = (tarea["validation"] or "").strip()
