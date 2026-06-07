@@ -18,9 +18,8 @@
 - **location**: `calculos.py`
 - **description**: Crea calculos.py con funciones puras: min_a_hhmm(total_min) devuelve string 'h:mm' (maneja negativos como '-1:30'); saldo_horas_por_operario(data, fecha_ini, fecha_fin) devuelve dict operario_id -> total_min neto sumando los registros de horas (EXTRA suma, DEVOLUCION resta, ya vienen con signo) dentro del rango de fechas inclusive; permisos_no_justificados(data, fecha_ini, fecha_fin) devuelve lista de permisos con justificante == 'NO_PRESENTO' en el rango. Fechas en formato 'YYYY-MM-DD', comparar como string. No usar Streamlit.
 - **validation**: `py -3.11 -m py_compile calculos.py`. min_a_hhmm(-90) debe dar '-1:30'.
-- **status**: Not Completed
-- **log**:
-
+- **status**: Completed
+- **log**: [2026-06-08 00:52] OK en intento 1: las tres funciones están implementadas correctamente. `min_a_hhmm(-90)` → `-1:30
 ### S1T2: App principal y resumen (app.py)
 - **depends_on**: [S1T1]
 - **location**: `app.py`
