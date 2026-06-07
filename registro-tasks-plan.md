@@ -25,9 +25,8 @@
 - **location**: `app.py`
 - **description**: Crea app.py, pagina principal Streamlit (titulo 'Registro Horas Extra y Permisos'). Muestra un selector de intervalo con opciones: Esta semana, Este mes, Rango personalizado (dos date_input). Con el rango elegido, mostrar una tabla resumen por operario con su saldo neto de horas (usando calculos.saldo_horas_por_operario y formateando con min_a_hhmm) y una tabla de permisos no justificados en ese rango (calculos.permisos_no_justificados, mostrando nombre de operario, fecha y tipo). Importar storage y calculos. Usar st.dataframe. Mapear operario_id a nombre via storage.listar_operarios.
 - **validation**: `py -3.11 -m py_compile app.py`. Checkpoint visual humano: el resumen se ve y los totales cuadran.
-- **status**: Not Completed
-- **log**:
-
+- **status**: Completed
+- **log**: [2026-06-08 00:53] OK en intento 1: app.py cumple la descripción y el criterio de compilación. Análisis punto por pu
 ### S1T3: Pagina Operarios (pages/1_Operarios.py)
 - **depends_on**: [S1T0]
 - **location**: `pages/1_Operarios.py`
