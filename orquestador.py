@@ -90,7 +90,18 @@ Reglas CRITICAS:
 
 # Prompts especificos por tarea (override de description). Opcional.
 PROMPTS_TAREA: dict[str, str] = {
-    # "S2T0": "Instruccion detallada especifica para esta tarea...",
+    "S1T4": (
+        "Crea pages/2_Horas.py (Streamlit) para registrar horas extra y devoluciones.\n"
+        "- Selectbox de operario: usa storage.listar_operarios(solo_activos=True), muestra el nombre.\n"
+        "- Radio tipo: 'Hora extra' -> 'EXTRA', 'Devolucion' -> 'DEVOLUCION'.\n"
+        "- date_input fecha (guardar como 'YYYY-MM-DD'), number_input horas y minutos, text_input comentario.\n"
+        "- Boton guardar: storage.add_hora(operario_id, fecha, tipo, horas, minutos, comentario).\n"
+        "- TABLA de registros existentes (storage.cargar()['horas']). CRITICO para la columna 'Tiempo':\n"
+        "  usa EXACTAMENTE calculos.min_a_hhmm(registro['total_min']). El campo 'total_min' YA viene\n"
+        "  NEGATIVO para las DEVOLUCION, asi que las devoluciones se mostraran en negativo (ej -1:30)\n"
+        "  automaticamente. NO recalcules desde horas/minutos (esos son siempre positivos y perderian el signo).\n"
+        "- Mapea operario_id a nombre con storage.listar_operarios(). Importa storage y calculos."
+    ),
 }
 
 
