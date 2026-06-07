@@ -57,8 +57,8 @@ registro-tasks-plan.md:
 - **location**: `pages/4_Fichajes.py`
 - **description**: Pagina Streamlit para registrar fichajes de entrada y salida. Selectbox operario. date_input fecha. Dos time_input: hora_entrada y hora_salida (guardar como string 'HH:MM'). Boton guardar llama storage.add_fichaje. Tabla debajo con los fichajes existentes (nombre, fecha, entrada, salida). Importar storage.
 - **validation**: `py -3.11 -m py_compile pages/4_Fichajes.py`. Checkpoint visual: se guarda entrada y salida.
-- **status**: Not Completed
-- **log**:
+- **status**: Completed
+- **log**: [2026-06-08 01:17] OK en intento 1: cumple todos los requisitos. Selectbox de operarios activos con `listar_operario
 +- **log**: [2026-06-08 00:54] OK en intento 1: el código es sintácticamente válido (py_compile pasará), importa storage, lista 
 registro-tasks-plan.md:
 ### S1T7: Pagina Sincronizar JSON (pages/5_Sincronizar.py)
