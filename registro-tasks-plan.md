@@ -39,8 +39,8 @@
 - **location**: `pages/2_Horas.py`
 - **description**: Pagina Streamlit para registrar horas. Selectbox de operario (solo activos, mostrar nombre). Radio tipo: 'Hora extra' (EXTRA) o 'Devolucion' (DEVOLUCION). date_input fecha. Dos number_input: horas y minutos. Campo comentario opcional. Boton guardar llama storage.add_hora. Debajo, tabla con los registros de horas existentes mostrando nombre operario, fecha, tipo, tiempo formateado con calculos.min_a_hhmm (devoluciones en negativo). Importar storage y calculos.
 - **validation**: `py -3.11 -m py_compile pages/2_Horas.py`. Checkpoint visual: una devolucion aparece en negativo en la tabla.
-- **status**: Not Completed
-- **log**:
+- **status**: Failed
+- **log**: [2026-06-08 01:15] Maximo de reintentos (3) alcanzado
 +- **log**: [2026-06-08 00:54] OK en intento 1: el código es sintácticamente válido (py_compile pasará), importa storage, lista 
 
 ### S1T5: Pagina Permisos (pages/3_Permisos.py)
