@@ -69,4 +69,11 @@ registro-tasks-plan.md:
 - **status**: Completed
 - **log**: [2026-06-08 01:18] OK en intento 1: El código cumple todos los requisitos: importa `storage` y `json`, implementa `s
 +- **log**: [2026-06-08 00:54] OK en intento 1: el código es sintácticamente válido (py_compile pasará), importa storage, lista 
-registro-tasks-plan.md:
+
+### S1T8: Archivo VERSION.txt
+- **depends_on**: [S1T0]
+- **location**: `VERSION.txt`
+- **description**: Crea el archivo VERSION.txt en la raiz del proyecto con exactamente este contenido en dos lineas: la primera linea "1.0.0" y la segunda linea "Registro de Horas Extra y Permisos". Nada mas.
+- **validation**: `py -3.11 -c "t=open('VERSION.txt').read().strip().splitlines(); assert t[0]=='1.0.0', 'version incorrecta'; assert len(t)==2, 'debe tener 2 lineas'"`
+- **status**: Completed
+- **log**: [2026-06-08 07:41] OK en intento 1: VERSION.txt contiene exactamente "1.0.0" en línea 1 y "Registro de Horas Extra y

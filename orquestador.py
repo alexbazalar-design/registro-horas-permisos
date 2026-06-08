@@ -44,6 +44,7 @@ if hasattr(sys.stdout, "reconfigure"):
 BASE_DIR = Path(__file__).parent
 PLAN_FILE = BASE_DIR / "registro-tasks-plan.md"
 LOG_FILE = BASE_DIR / "orquestador.log"
+AIDER_LOG_FILE = BASE_DIR / "aider.log"
 AIDER_MODEL = "deepseek/deepseek-coder"
 MAX_REINTENTOS = 3          # reintentos de Aider por tarea
 MAX_REINTENTOS_REVISION = 3 # reintentos de la REVISION de Claude
@@ -284,7 +285,12 @@ def ejecutar_aider(prompt: str, archivos: list[str] = None) -> tuple[bool, str]:
             env=env, stdin=subprocess.DEVNULL,
             encoding="utf-8", errors="replace",
         )
-        return result.returncode == 0, (result.stdout or "") + "\n" + (result.stderr or "")
+        output_completo = (result.stdout or "") + "\n" + (result.stderr or "")
+        ts = datetime.now().strftime("%H:%M:%S")
+        with open(AIDER_LOG_FILE, "a", encoding="utf-8") as f:
+            f.write(f"\n{'='*60}\n[{ts}] Aider — archivos: {archivos}\n{'='*60}\n")
+            f.write(output_completo)
+        return result.returncode == 0, output_completo
     except subprocess.TimeoutExpired:
         return False, f"Timeout despues de {TIMEOUT_AIDER}s"
     except Exception as e:
