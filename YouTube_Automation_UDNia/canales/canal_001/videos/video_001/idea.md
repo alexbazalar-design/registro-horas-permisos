@@ -1,23 +1,48 @@
 # Idea — video_001
 
-> Punto de partida del vídeo. Define de qué trata y por qué funcionará.
+> Primer Short aprobado del canal **"La Biblia en imágenes"**. Cumple la
+> **Regla de suma positiva** (ver `CLAUDE.md`).
 
 ## Tipo
 
-Short / Largo: _(pendiente — empezar con Short según UDNia)_
+**Short** vertical 9:16, de 35–42 s.
+
+## Tema
+
+La visión de Ezequiel: ruedas cubiertas de ojos.
+
+## Referencia bíblica
+
+**Ezequiel 1, 15-18** (Biblia canónica).
+
+## Título principal
+
+*La visión de Ezequiel que casi nadie imagina así*
 
 ## Idea / gancho
 
-_(Pendiente)_
+La Biblia describe una visión asombrosa: ruedas enormes, cruzadas entre sí y
+llenas de ojos alrededor, que se mueven junto a los seres vivientes. Una imagen
+de **majestad y gloria de Dios**, no de terror.
 
-## Promesa al espectador
+## Enfoque
 
-_(Qué se lleva quien lo ve.)_
+Representación visual respetuosa y cinematográfica del pasaje, fiel al texto
+canónico. Tono de asombro, reverencia y contemplación. Sin morbo, terror vulgar,
+conspiración ni ambigüedad doctrinal.
 
-## Por qué puede funcionar
+## Por qué se eligió
 
-_(Demanda, tendencia, curiosidad, etc.)_
+- Pasaje visualmente impactante y poco representado de forma fiel.
+- Alto potencial de curiosidad sana y de retención en formato Short.
+- Permite aplicar la Regla de suma positiva: impacta y suma, sin deformar.
+- Punto de arranque sólido para el micronicho de visiones y símbolos bíblicos.
+
+## Objetivo
+
+Crear **asombro visual y curiosidad respetuosa**, no polémica. Invitar a
+contemplar la Escritura y a seguir el canal.
 
 ## Estado
 
-Idea (pendiente de validar).
+**Aprobado.** Guion final disponible → en producción.

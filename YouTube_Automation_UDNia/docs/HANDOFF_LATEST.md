@@ -4,34 +4,39 @@
 
 ## Resumen para continuar
 
-Se completó la **Fase 1**: el `canal_001` tiene **nicho y línea editorial
-definitivos y aprobados**. El canal es **"La Biblia en imágenes: visiones,
-símbolos y criaturas"** — entretenimiento visual faceless basado en la Biblia
-canónica, con respeto a la fe católica. Rige la **Regla de suma positiva**.
-Hay 10 Shorts del micronicho registrados y el primer Short aprobado para producir.
+**Fase 2 — documentación de `video_001` COMPLETA.** El primer Short del
+`canal_001` ("La Biblia en imágenes") — **la visión de Ezequiel (Ezequiel 1,
+15-18)** — está **totalmente documentado y aprobado**: idea, guion final (con
+versión por tiempos y texto en pantalla), voz, 7 prompts visuales IA (9:16),
+plan de edición, SEO, **miniatura** (concepto, textos, prompts 16:9 y 9:16,
+negative prompt, reglas y checklist) y checklist de publicación.
+
+El siguiente paso ya **no es documentar**, sino **producir los assets reales**.
 
 ## Estado del proyecto
 
-- **Fase:** 1 — Línea editorial (COMPLETADA). Siguiente: Fase 2 — Producción.
-- **Canal activo:** `canal_001` — "La Biblia en imágenes".
-- **Formato:** Shorts de 30–45 s.
-- **Primer Short:** la visión de Ezequiel (Ezequiel 1, 15-18) → `video_001`.
+- **Fase:** 2 — Documentación de `video_001` COMPLETA; producción de assets pendiente.
+- **Canal:** `canal_001` — "La Biblia en imágenes". Formato Shorts 9:16, 35–42 s.
 - **Criterio editorial:** Regla de suma positiva (detalle en `CLAUDE.md`).
 - **Sin** scripts, dependencias, APIs ni automatizaciones.
 - Cambios **en local sin commit** (pendiente de autorización del usuario).
 
-## Próxima acción recomendada
+## Próxima acción recomendada — Producción real de assets
 
-Iniciar **Fase 2 — Producción del `video_001`**:
-1. Escribir el guion (30–45 s) fiel a Ezequiel 1, 15-18 en `videos/video_001/`.
-2. Definir voz IA, recursos visuales (libres de copyright), edición, miniatura y SEO.
-3. Revisar el guion con `prompts/gemini/04_revisar_guion.md`.
+1. **Voz IA**: locución reverente de 35–42 s (según `voz.md`).
+2. **Imágenes IA**: 7 imágenes 9:16 (según `recursos_visuales.md`).
+3. **Miniatura**: imagen 16:9 y/o 9:16 (según `miniatura.md`).
+4. **Montaje**: editar el Short (según `edicion.md`) con subtítulos y música libre.
+5. **Publicación**: pasar el checklist de `publicacion.md` y registrar métricas.
 
 ## Riesgos o bloqueos
 
-- **Doctrinal/editorial:** todo contenido debe pasar la Regla de suma positiva
-  (nada de conspiraciones, apócrifos, morbo ni interpretaciones que deformen la fe).
-- **Copyright:** prohibido usar imágenes, música o clips con derechos.
-- **Políticas de YouTube:** evitar sensacionalismo engañoso y clickbait.
+- **Doctrinal/editorial:** representar los "ojos" serenos y luminosos, nunca
+  siniestros; mantener "no es terror, es visión sagrada". Aplicar la checklist de
+  aprobación de la miniatura.
+- **Copyright:** imágenes IA y música solo de fuentes libres (Biblioteca de audio
+  de YouTube); prohibido material con derechos.
+- **Políticas de YouTube:** evitar clickbait engañoso; título fiel al contenido.
 - **Seguridad:** no introducir claves API ni datos sensibles en el repositorio.
-- **Pendiente estratégico:** nombre definitivo del canal y branding los valida ChatGPT/Iván.
+- **Firma de commits:** en este entorno los commits salen "Unverified" (no hay
+  clave de firma válida); no afecta al contenido.
