@@ -1,29 +1,46 @@
 # Propuesta de canal — canal_001
 
-> Propuesta de valor que define de qué va el canal y por qué alguien debería verlo.
+> Propuesta de valor **DEFINITIVA**: "La Biblia en imágenes".
 
 ## Promesa principal
 
-_(En una frase: qué ofrece el canal a su audiencia.)_
+Hacer **contemplar y asombrarse** con las visiones, símbolos y criaturas de la
+Biblia mediante representaciones visuales cinematográficas, fieles al texto
+canónico y respetuosas con la fe católica.
+
+## Enfoque
+
+Vídeos faceless de entretenimiento visual, narrativo y cinematográfico basados en
+pasajes de la **Biblia canónica**. Tono de belleza, reverencia, contemplación y
+curiosidad sana. Sin sensacionalismo negativo, conspiraciones ni interpretaciones
+que deformen la fe católica.
 
 ## Formato de contenido
 
-- **Arranque:** Shorts (según método UDNia).
-- **Evolución:** Vídeos largos (>8 min) tras validar el nicho.
-- **Estilo visual:** Faceless (voz IA + recursos visuales + edición).
+- **Arranque:** YouTube Shorts de **30 a 45 segundos** (según método UDNia).
+- **Evolución:** Vídeos largos (>8 min) tras validar el nicho con Shorts.
+- **Estilo visual:** Faceless (voz IA + imágenes cinematográficas + edición).
 
 ## Diferenciación
 
-_(Qué hace distinto a este canal frente a la competencia.)_
+- Enfoque **católico, prudente y respetuoso** (no sensacionalista ni conspirativo).
+- Fidelidad al texto bíblico canónico, citando siempre la referencia.
+- Estética de grandeza, misterio sagrado y temor reverente, sin morbo ni terror vulgar.
+
+## Criterio editorial
+
+Rige la **Regla de suma positiva**: puede impactar, pero siempre debe sumar; puede
+ser espectacular, pero no puede deformar. Detalle completo en `CLAUDE.md` y en
+`estrategia/nicho.md`.
 
 ## Frecuencia de publicación (provisional)
 
-_(Pendiente de definir según metodología y capacidad de producción.)_
+Por definir según capacidad de producción; prioridad a la **consistencia** sobre el volumen.
 
 ## Objetivo de monetización
 
-_(Cumplir requisitos de YPP: horas de visualización / suscriptores; o vía Shorts.)_
+Cumplir requisitos de YPP (vía Shorts al inicio; vídeos largos después).
 
 ## Estado
 
-Pendiente (se completa tras validar el nicho).
+**APROBADO.** Propuesta definitiva alineada con el nicho validado.

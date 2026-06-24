@@ -43,6 +43,77 @@ Al final de cada sesión, Claude debe entregar:
 - **Siguiente paso recomendado.**
 - Actualizar `HANDOFF_LATEST.md` para continuar en otra sesión.
 
+## Criterio editorial — Regla de suma positiva (canal_001)
+
+> Línea editorial **definitiva y aprobada** del canal "La Biblia en imágenes".
+> Aplica a todo el contenido del `canal_001`.
+
+Se permite usar dramatización visual, imaginación cinematográfica y recursos
+narrativos potentes **siempre que el resultado sea positivo y respetuoso** con la
+fe católica y el texto bíblico canónico.
+
+**Regla práctica:**
+- Si suma a la imaginación de forma **positiva**, puede aprobarse.
+- Si suma a la imaginación pero **alimenta una idea negativa, confusa, ambigua o
+  contraria a la fe**, debe rechazarse.
+- Puede ser espectacular, pero **no puede deformar**.
+- Puede generar asombro, pero **no confusión**.
+- Puede impactar, pero **siempre debe sumar**.
+
+### Aprobado
+
+- Imágenes majestuosas, épicas o asombrosas.
+- Representaciones visuales que ayuden a imaginar el pasaje bíblico.
+- Tono de belleza, reverencia, contemplación y curiosidad sana.
+- Interpretaciones visuales prudentes que no contradigan el sentido del texto.
+- Sensación de grandeza, misterio sagrado o temor reverente.
+- Recursos visuales que aumenten el interés por la Biblia sin deformarla.
+
+### No aprobado
+
+- Cualquier idea que alimente una percepción negativa de la fe católica.
+- Ambigüedad doctrinal.
+- Sospecha contra la Iglesia.
+- Sensacionalismo oscuro o anticatólico.
+- Morbo, burla o terror vulgar.
+- Interpretaciones que deformen el sentido bíblico.
+- Textos apócrifos como base del contenido.
+- Teorías conspirativas.
+- Predicciones actuales del fin del mundo.
+- Relacionar profecías con política actual, microchips, noticias o conspiraciones.
+- Cualquier tema que sugiera vínculos, hechos o interpretaciones no bíblicas sobre
+  Jesús, la Virgen María, los apóstoles o la doctrina católica.
+- Imágenes, música o clips con copyright.
+
+### Lenguaje recomendado
+
+- "según el texto bíblico"
+- "el pasaje describe"
+- "la visión de Ezequiel muestra"
+- "San Juan describe en el Apocalipsis"
+- "la Escritura presenta esta imagen"
+- "una imagen poderosa de la Biblia"
+- "símbolo bíblico"
+- "visión profética"
+- "representación visual inspirada en el pasaje"
+- "una forma visual de contemplar este relato"
+- "una imagen que invita al asombro"
+
+### Lenguaje a evitar
+
+- "la verdad oculta"
+- "prohibido"
+- "censurado"
+- "la Iglesia lo ocultó"
+- "nadie quiere que sepas"
+- "Jesús y María Magdalena"
+- "el Vaticano miente"
+- "los textos que cambiaron la Biblia"
+- "prueba definitiva"
+- "confirmado por la ciencia" (si no hay fuente clara)
+- "demoníaco" usado como recurso morboso
+- "terrorífico" si convierte lo sagrado en horror vulgar
+
 ## Qué NO hacer (estado actual: Fase 0)
 
 - No crear scripts complejos.
